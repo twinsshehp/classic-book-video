@@ -687,8 +687,8 @@ def render_video(
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="名著工笔评书短视频渲染器 v3（动势衔接自然切镜版）")
-    ap.add_argument("--storyboard", required=True, help="storyboard.json 路径")
-    ap.add_argument("--out-dir", required=True, help="输出目录")
+    ap.add_argument("-s", "--storyboard", required=True, help="storyboard.json 路径")
+    ap.add_argument("-o", "--out-dir", required=True, help="输出目录")
     ap.add_argument("--width", type=int, default=1080)
     ap.add_argument("--height", type=int, default=1920)
     ap.add_argument("--fps", type=int, default=60)

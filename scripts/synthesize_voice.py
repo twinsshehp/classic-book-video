@@ -423,16 +423,16 @@ def synthesize_storyboard(
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="名著工笔评书本地 Qwen3-TTS 克隆配音（开源版）")
-    ap.add_argument("--storyboard", help="storyboard.json 路径（批量模式）")
-    ap.add_argument("--out-dir", help="批量输出目录")
+    ap.add_argument("-s", "--storyboard", help="storyboard.json 路径（批量模式）")
+    ap.add_argument("-o", "--out-dir", help="批量输出目录")
     ap.add_argument("--text", help="单句试听文本（单句模式）")
     ap.add_argument("--out", help="单句输出 WAV 路径")
-    ap.add_argument("--ref-audio", default=str(DEFAULT_REF_WAV), help="参考干声 WAV 路径，默认 assets/voice/ref_voice.wav")
-    ap.add_argument("--ref-text", default=str(DEFAULT_REF_TXT), help="参考干声原文 TXT 路径，默认 assets/voice/ref_voice.txt")
-    ap.add_argument("--model", choices=["1.7B", "0.6B"], default="1.7B", help="模型规格，默认 1.7B")
+    ap.add_argument("-a", "--ref-audio", default=str(DEFAULT_REF_WAV), help="参考干声 WAV 路径，默认 assets/voice/ref_voice.wav")
+    ap.add_argument("-t", "--ref-text", default=str(DEFAULT_REF_TXT), help="参考干声原文 TXT 路径，默认 assets/voice/ref_voice.txt")
+    ap.add_argument("-m", "--model", choices=["1.7B", "0.6B"], default="1.7B", help="模型规格，默认 1.7B")
     ap.add_argument("--device", choices=["auto", "cuda", "mps", "cpu"], default="auto", help="推理设备")
     ap.add_argument("--scene-gap", type=float, default=0.28, help="镜间自然停顿（秒）")
-    ap.add_argument("--allow-download", action="store_true", help="本地无缓存时允许从 HuggingFace 自动下载权重")
+    ap.add_argument("-D", "--allow-download", action="store_true", help="本地无缓存时允许从 HuggingFace 自动下载权重")
     args = ap.parse_args()
 
     ref_wav = Path(args.ref_audio).expanduser().resolve()
