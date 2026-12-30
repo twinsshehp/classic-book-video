@@ -1,0 +1,57 @@
+{
+  "book": "三国演义",
+  "episode_title": "三国演义十大顶级谋士上集",
+  "collection_name": "三国十大顶级谋士上集",
+  "style_preset": "ink_epic",
+  "cover_main_title": "三国十大谋士",
+  "cover_sub_title": "上集 · 第十名至第六名",
+  "pronunciation_overrides": {
+    "贾诩": "假许",
+    "荀彧": "荀玉",
+    "下邳": "下批"
+  },
+  "characters": [
+    {
+      "id": "chen_gong",
+      "name": "陈宫",
+      "appearance": "四十余岁清瘦文士，剑眉深目，留三缕黑须，神色刚烈决绝",
+      "costume": "深青色汉代文官宽袖曲裾长袍，头戴黑色进贤冠，腰系素玉带"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "shot_role": "hook_establishing",
+      "motion": "zoom_in",
+      "duration": 9.0,
+      "narration": "聊起三国演义里的顶级谋士，您心里头一个蹦出来的，多半是诸葛亮或者司马懿。",
+      "image_prompt": "汉末乱世高山古亭远景，群山云海翻涌，苍松斜逸，石案上摊开竹简与舆图，做旧绢本青绿山水工笔重彩画卷，9:16 竖屏无文字"
+    },
+    {
+      "id": 2,
+      "shot_role": "character_intro",
+      "character_id": "chen_gong",
+      "motion": "zoom_reveal",
+      "duration": 9.5,
+      "narration": "第十名，陈宫。全书少有连曹操都几次低头挽留的谋士，宁可赴死也不再低头。",
+      "image_prompt": "陈宫全身定妆立像，立于白门楼青石城墙之上，微风吹动深青宽袖长袍，神色刚直沉静，远景寒烟古城，宋明古籍工笔重彩风，9:16 竖屏无文字"
+    },
+    {
+      "id": 3,
+      "shot_role": "turning_point",
+      "character_id": "chen_gong",
+      "motion": "pan_left",
+      "duration": 9.5,
+      "narration": "可偏偏他辅佐的是吕布，下邳城破那一天，满城束手就擒，他却从容走下城楼。",
+      "image_prompt": "下邳城门寒风肃杀，陈宫双手被缚仍昂首直行，身侧甲士持戟林立，远处城头残旗飘动，暗金与玄墨低饱和工笔重彩，9:16 竖屏无文字"
+    },
+    {
+      "id": 4,
+      "shot_role": "imagery",
+      "motion": "zoom_out",
+      "duration": 8.5,
+      "narration": "他的风骨就像寒冬城头折不断的一杆青竹，宁可断在风雪里，也不肯弯腰。",
+      "image_prompt": "白雪覆盖的古城墙角，一株挺拔青竹迎风傲立，竹叶覆霜微颤，冷灰宣纸背景留白，诗意空镜无人像，工笔重彩，9:16 竖屏无文字"
+    }
+  ]
+}

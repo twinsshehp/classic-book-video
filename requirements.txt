@@ -1,0 +1,6 @@
+numpy>=1.24
+pillow>=10.0
+soundfile>=0.12
+# Optional local voice cloning (Qwen3-TTS)
+# torch>=2.4
+# qwen-tts

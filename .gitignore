@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.tmp/
+output/
+work/
+# Prevent accidentally committing personal voice recordings
+assets/voice/*.wav
+assets/voice/*.mp3
+assets/voice/*.m4a
+assets/voice/*.flac
+assets/voice/ref_voice.txt
